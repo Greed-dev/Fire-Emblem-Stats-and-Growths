@@ -1,0 +1,1551 @@
+{
+  "game": "three-houses",
+  "source": "Community Maddening NG meta consensus",
+  "certification_dip_tips": [
+    "Lv. 5 Monk: raises Mag to 8 and Res to 4 for units low on magic/resistance.",
+    "Lv. 10 Armored Knight: permanently boosts HP to 30 and Def to 12 (huge on squishy mages and fliers).",
+    "Lv. 10 Thief: raises Dex and Spd to 11.",
+    "Lv. 10 Brigand: raises Str to 10.",
+    "Lv. 20 Warlock: raises Mag to 17 and Res to 15 (exam-only must-have for Dark Flier / Valkyrie).",
+    "Lv. 20 Wyvern Rider / Warrior: raises Str to 18 / 19.",
+    "Lv. 20 Fortress Knight: raises HP to 35 and Def to 17.",
+    "Lv. 30 Wyvern Lord / Falcon Knight / War Master: top Spd (20) and Str (20) floors."
+  ],
+  "key_masteries": {
+    "Commoner": "HP +5 (early survivability and +5 Vengeance damage).",
+    "Noble": "HP +5 (early survivability and +5 Vengeance damage).",
+    "Fighter": "Strength +2 (early damage).",
+    "Soldier": "Defense +2 and Reposition (best early movement utility).",
+    "Myrmidon": "Speed +2 and Swap.",
+    "Monk": "Magic +2 and Draw Back.",
+    "Brigand": "Death Blow (+6 Str when initiating combat).",
+    "Mage": "Fiendish Blow (+6 Mag when initiating combat).",
+    "Pegasus Knight": "Darting Blow (+6 AS when initiating combat; Female only).",
+    "Archer": "Hit +20 (+20 Hit).",
+    "Valkyrie": "Uncanny Blow (+30 Hit when initiating combat; Female only).",
+    "Dark Flier": "Transmute (+3 all stats for 1 turn after taking magic damage; Female only).",
+    "War Monk/Cleric": "Brawl Avo +20 and Pneuma Gale.",
+    "Sniper": "Hunter's Volley (class-locked 2-hit brave Bow art, +1 range).",
+    "Grappler": "Fierce Iron Fist (class-locked 3-hit brave Gauntlet art; Male only).",
+    "War Master": "Quick Riposte (guaranteed double & blocks enemy doubles at >=50% HP; Male only).",
+    "Dancer": "Dance utility, Sword Avo +20, and Special Dance.",
+    "Death Knight": "Counterattack (retaliate at any range; Jeritza only)."
+  },
+  "builds": {
+    "protagonist": {
+      "archetype": "Flying Carry (F!Byleth) / Grappler or War Master (M!Byleth)",
+      "why": "F!Byleth grabs Darting Blow (Pegasus Knight) + Death Blow (Brigand) into Wyvern Lord (flight, Canto, Axefaire). M!Byleth swaps Pegasus Knight for Archer (Hit +20) and typically finishes in Grappler or War Master.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "edelgard": {
+      "archetype": "Raging Storm Wyvern Lord",
+      "why": "Flight and 8 Move maximize Aymr's Raging Storm extra-action chains. Pegasus Knight (Darting Blow) + Brigand (Death Blow) beat Emperor's low Move and speed penalty.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "hubert": {
+      "archetype": "Dark Knight Debuffer",
+      "why": "Locked out of female-only magic fliers/Gremory, so Dark Knight (Canto, 7 Move, Dark Tomefaire) is his best endgame option after Mage (Fiendish Blow).",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Dark Bishop",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "dorothea": {
+      "archetype": "Dancer (Meteor Support) / Gremory",
+      "why": "Top Dancer pick because equipping Meteor grants linked-attack Hit/Avo bonuses across the map while she dances every turn. Gremory is the alternative for x2 Meteor.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Warlock",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Gremory",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "ferdinand": {
+      "archetype": "Swift Strikes Wyvern Lord / Paladin",
+      "why": "Swift Strikes (A Lances, 2-hit brave art) paired with Death Blow (Brigand) and Hit +20 (Archer). Paladin gives easier Lancefaire; Wyvern Lord trades it for flight.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Soldier",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Paladin",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "bernadetta": {
+      "archetype": "Vengeance / Encloser Bow Knight (or Paladin/Falcon Knight)",
+      "why": "Vengeance + her +5 Atk personal + Encloser (A Bows). Bow Knight gives Canto and long-range Encloser lockdown; Paladin and Falcon Knight maximize Vengeance mobility.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Soldier",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Paladin",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Bow Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "caspar": {
+      "archetype": "Grappler / War Master",
+      "why": "Fierce Iron Fist (3-hit brave Gauntlet art) fixes his modest speed; War Master adds Crit +20 and Quick Riposte.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "petra": {
+      "archetype": "Dodge-Tank / Battalion Wrath Wyvern Lord",
+      "why": "60% Spd growth + Avoid +10 + Canto + flight + Battalion Wrath makes Petra a premier player- and enemy-phase carry.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "linhardt": {
+      "archetype": "Bishop (Double-Warp Healer)",
+      "why": "Locked out of Gremory, so Bishop is best for White Magic Uses x2 (double Warp and Physic) and Heal +10.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Bishop",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "dimitri": {
+      "archetype": "Battalion Wrath + Vantage Paladin",
+      "why": "Only unit who gets both Battalion Vantage and Battalion Wrath. Paladin grants Lancefaire, Canto, and 8 Move without fighting his axe bane.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Soldier",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Paladin",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "dedue": {
+      "archetype": "Vengeance / Fierce Iron Fist War Master",
+      "why": "Massive HP supercharges Vengeance; Grappler/War Master give Fierce Iron Fist and Quick Riposte to bypass his 20% Spd growth.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "felix": {
+      "archetype": "Grappler / War Master Crit Carry",
+      "why": "High Str/Spd + Crest procs shine with Fierce Iron Fist (Grappler) and Crit +20 (War Master); Sniper is a strong low-investment alternative.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "mercedes": {
+      "archetype": "Bishop -> Gremory Healer",
+      "why": "Double Physic and Fortify charges in Bishop (Heal +10) and Gremory (+1 Move and double Reason casts).",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Bishop",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Gremory",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "ashe": {
+      "archetype": "Hunter's Volley Sniper",
+      "why": "No native brave combat art, so Sniper's Hunter's Volley (2-hit brave Bow art at +1 range) keeps him killing reliably.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Sniper",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "annette": {
+      "archetype": "Bolt Axe / Lightning Axe Wyvern Lord (or Dark Flier)",
+      "why": "Crusher, Lightning Axe, and Bolt Axe turn her high Mag into mobile flying one-shots while keeping Rally support. Warlock certification at Lv. 20 locks in 17 Mag.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "sylvain": {
+      "archetype": "Swift Strikes Paladin (or Wyvern Lord)",
+      "why": "Easy early recruit with Lance/Riding boons and Swift Strikes (A Lances). Paladin adds Lancefaire, Canto, and 8 Move with low effort.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Soldier",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Paladin",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "ingrid": {
+      "archetype": "Falcon Knight Dodge-Tank",
+      "why": "Stands out as a fast high-Res mage-baiting dodge tank. Brigand (Death Blow) and Wyvern Rider (18 Str base) fix lower Str rolls.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Soldier",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Falcon Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "claude": {
+      "archetype": "Barbarossa Flying Archer",
+      "why": "Free story upgrades Wyvern Master -> Barbarossa give Bowfaire, Canto, 8 Move, flight, and Wind God.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Master",
+          "tier": "Unique"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Barbarossa",
+          "tier": "Unique"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "lorenz": {
+      "archetype": "Dark Knight",
+      "why": "Balanced Str/Mag growths match Dark Knight (Canto + Tomefaires); also brings Thyrsus (+2 magic range) from his paralogue.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Warlock",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "hilda": {
+      "archetype": "Wyvern Lord Frontliner",
+      "why": "Natural Axe/Lance strengths and great Str/Spd growths make Pegasus Knight -> Wyvern Rider -> Wyvern Lord ideal.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "raphael": {
+      "archetype": "Grappler / War Master",
+      "why": "Fierce Iron Fist fixes low speed on player phase; War Master unlocks Quick Riposte and Crit +20 for enemy phase.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "lysithea": {
+      "archetype": "Double-Warp Gremory (+ Armored Knight & Warlock dips)",
+      "why": "60% Mag growth, B-Faith Warp, and Dark Spikes. Gremory doubles Warp and Dark magic charges; Armored Knight at Lv. 10 jumps Def from ~3 to 12, and Warlock at Lv. 20 guarantees 17 Mag.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Valkyrie",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Gremory",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 10,
+          "class": "Armored Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "ignatz": {
+      "archetype": "High-Crit Sniper",
+      "why": "Built-in Hit +20 personal + Hunter's Volley + early Rally Speed make him ultra-reliable at long range.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Sniper",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "marianne": {
+      "archetype": "Valkyrie -> Dark Flier (or Dancer)",
+      "why": "Physic, Silence, and Frozen Lance shine with Valkyrie (Uncanny Blow) and Dark Flier (flight + Canto). Dip Warlock at Lv. 20 to fix low DLC class bases.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Valkyrie",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Flier",
+          "tier": "DLC Exclusive"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "leonie": {
+      "archetype": "Point-Blank Volley Bow Knight",
+      "why": "No banes, great balanced growths, and Point-Blank Volley (2-hit brave Bow art) pair cleanly with Bow Knight's 8 Move, Canto, and Bowrange +2.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Sniper",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Bow Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "manuela": {
+      "archetype": "Warp / Support Gremory (or Trickster)",
+      "why": "Brings Warp and Bolting utility; Gremory doubles both charges while Trickster offers front-line Foul Play.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 9,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Priest",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Bishop",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Gremory",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "hanneman": {
+      "archetype": "Dark Knight Meteor Artillery",
+      "why": "High Mag growth with Meteor; Dark Knight gives Canto and Tomefaire (Magic Bow Sniper is another strong option).",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 9,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Warlock",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "seteth": {
+      "archetype": "Swift Strikes Wyvern Lord",
+      "why": "Joins at Lv. 23 as Wyvern Rider with Lance/Axe/Flying boons and Swift Strikes. Quick Brigand dip for Death Blow finishes him.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "flayn": {
+      "archetype": "Dark Flier Flying Rescue Support",
+      "why": "B-Faith Rescue + Black Tomefaire + flight and Canto let her pull allies to safety and retreat; dip Warlock at Lv. 20 for 17 Mag.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Flier",
+          "tier": "DLC Exclusive"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "cyril": {
+      "archetype": "Point-Blank Volley Wyvern Lord",
+      "why": "Early Point-Blank Volley (C+ Bows), Vengeance (C+ Lances), Aptitude (+20% growths), and Wyvern boons make him a standout flier.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "catherine": {
+      "archetype": "Falcon Knight / Wyvern Lord",
+      "why": "Huge base stats and Thunderbrand (brave Relic sword) thrive with flight, Canto, Death Blow, and Darting Blow.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Pegasus Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Wyvern Rider",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Falcon Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "alois": {
+      "archetype": "Grappler / War Master",
+      "why": "High base Str flows straight into Fierce Iron Fist (Grappler) and Quick Riposte / Crit +20 (War Master).",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "gilbert": {
+      "archetype": "Great Knight / Wyvern Lord Smite Tank",
+      "why": "High Defense fits Great Knight bulk; certifying Wyvern Lord instantly rescues his Spd stat via its 20 Spd base floor.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 19,
+          "class": "Armored Knight",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Paladin",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Great Knight",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 30,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ]
+    },
+    "shamir": {
+      "archetype": "Plug-and-Play Sniper",
+      "why": "Recruited early as an Advanced Sniper ready for Hunter's Volley; quick Brigand (Death Blow) + Archer (Hit +20) dips finish her build.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Sniper",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "yuri": {
+      "archetype": "Trickster Utility / Sniper Carry",
+      "why": "Trickster unlocks Foul Play for positional plays, while Sniper (Hunter's Volley) locks in reliable Maddening KOs.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Trickster",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Sniper",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "balthus": {
+      "archetype": "Grappler / War Master Bruiser",
+      "why": "King of Grappling (+6 Str/Def at <=50% HP) dominates early game and scales naturally into Fierce Iron Fist and Quick Riposte.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Grappler",
+          "tier": "Advanced"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "War Master",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "constance": {
+      "archetype": "Dark Flier (Bolting / Rescue Nuker)",
+      "why": "60% Mag growth + Bolting + Rescue pair with Dark Flier flight and Canto; dip Warlock at Lv. 20 for 17 Mag.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Noble",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Valkyrie",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Dark Flier",
+          "tier": "DLC Exclusive"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "hapi": {
+      "archetype": "Valkyrie -> Gremory (Double Warp)",
+      "why": "Warp, Physic, and dark debuffs pair with Uncanny Blow (+30 Hit) and Gremory's x2 uses; dip Warlock at Lv. 20 for 17 Mag.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Monk",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 19,
+          "class": "Mage",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Valkyrie",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Gremory",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": [
+        {
+          "level": 20,
+          "class": "Warlock",
+          "tier": "Advanced"
+        }
+      ]
+    },
+    "jeritza": {
+      "archetype": "Death Knight -> Wyvern Lord",
+      "why": "Joins in Death Knight with 60% Spd growth and masters Counterattack (retaliate at any range), then adds flight in Wyvern Lord.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 19,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 29,
+          "class": "Death Knight",
+          "tier": "DLC Exclusive"
+        },
+        {
+          "from": 30,
+          "to": 99,
+          "class": "Wyvern Lord",
+          "tier": "Master"
+        }
+      ],
+      "extra_certifications": []
+    },
+    "anna": {
+      "archetype": "Hunter's Volley Sniper",
+      "why": "Fast unit without supports or brave arts, so Sniper's Hunter's Volley delivers dependable KOs.",
+      "schedule": [
+        {
+          "from": 1,
+          "to": 4,
+          "class": "Commoner",
+          "tier": "Unique"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "class": "Fighter",
+          "tier": "Beginner"
+        },
+        {
+          "from": 10,
+          "to": 14,
+          "class": "Brigand",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 15,
+          "to": 19,
+          "class": "Archer",
+          "tier": "Intermediate"
+        },
+        {
+          "from": 20,
+          "to": 99,
+          "class": "Sniper",
+          "tier": "Advanced"
+        }
+      ],
+      "extra_certifications": []
+    }
+  }
+}

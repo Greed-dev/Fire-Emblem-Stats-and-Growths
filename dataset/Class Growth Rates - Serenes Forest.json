@@ -1,0 +1,1954 @@
+{
+  "game": "three-houses",
+  "stat_keys": [
+    "hp",
+    "str",
+    "mag",
+    "dex",
+    "spd",
+    "lck",
+    "def",
+    "res",
+    "cha"
+  ],
+  "player": [
+    {
+      "id": "noble",
+      "name": "Noble",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 0,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "commoner",
+      "name": "Commoner",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 0,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 0
+      }
+    },
+    {
+      "id": "dancer",
+      "name": "Dancer",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": -5,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": -5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "enlightened-one",
+      "name": "Enlightened One",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "armored-lord",
+      "name": "Armored Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "high-lord",
+      "name": "High Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 0,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "wyvern-master",
+      "name": "Wyvern Master",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 5,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "emperor",
+      "name": "Emperor",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "great-lord",
+      "name": "Great Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "barbarossa",
+      "name": "Barbarossa",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "myrmidon",
+      "name": "Myrmidon",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 5,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "soldier",
+      "name": "Soldier",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "fighter",
+      "name": "Fighter",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 5,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "lord",
+      "name": "Lord",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "mercenary",
+      "name": "Mercenary",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 0,
+        "dex": 0,
+        "spd": 5,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "thief",
+      "name": "Thief",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 10,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "armored-knight",
+      "name": "Armored Knight",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": -10,
+        "lck": 0,
+        "def": 10,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "cavalier",
+      "name": "Cavalier",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 0,
+        "dex": 5,
+        "spd": -10,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "brigand",
+      "name": "Brigand",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": 0,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 5,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "brawler",
+      "name": "Brawler",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": -10,
+        "dex": 10,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": -5,
+        "mag": 10,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-mage",
+      "name": "Dark Mage",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": -5,
+        "mag": 10,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": -5,
+        "mag": 5,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "pegasus-knight",
+      "name": "Pegasus Knight",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 15,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "swordmaster",
+      "name": "Swordmaster",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 25,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 20,
+        "lck": 0,
+        "def": 0,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 20,
+        "spd": 20,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 0
+      }
+    },
+    {
+      "id": "fortress-knight",
+      "name": "Fortress Knight",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": -10,
+        "lck": 0,
+        "def": 15,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 5,
+        "spd": -10,
+        "lck": 5,
+        "def": 5,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "wyvern-rider",
+      "name": "Wyvern Rider",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": -5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 15,
+        "mag": -5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "sniper",
+      "name": "Sniper",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 5,
+        "mag": 0,
+        "dex": 20,
+        "spd": 0,
+        "lck": 10,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "grappler",
+      "name": "Grappler",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 10,
+        "mag": 0,
+        "dex": 10,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "warlock",
+      "name": "Warlock",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-bishop",
+      "name": "Dark Bishop",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 10,
+        "def": -5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "falcon-knight",
+      "name": "Falcon Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 20,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "wyvern-lord",
+      "name": "Wyvern Lord",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": -5,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "mortal-savant",
+      "name": "Mortal Savant",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": -10,
+        "lck": 10,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "great-knight",
+      "name": "Great Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": -10,
+        "lck": 0,
+        "def": 5,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "bow-knight",
+      "name": "Bow Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": -5,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-knight",
+      "name": "Dark Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 5,
+        "mag": 10,
+        "dex": 0,
+        "spd": -5,
+        "lck": 0,
+        "def": 5,
+        "res": 10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "holy-knight",
+      "name": "Holy Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": -5,
+        "lck": 10,
+        "def": 5,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "war-master",
+      "name": "War Master",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "gremory",
+      "name": "Gremory",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "trickster",
+      "name": "Trickster",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 15,
+        "spd": 20,
+        "lck": 10,
+        "def": 0,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "war-monk-cleric",
+      "name": "War Monk/Cleric",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 10,
+        "mag": 5,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-flier",
+      "name": "Dark Flier",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 5,
+        "str": 0,
+        "mag": 5,
+        "dex": 0,
+        "spd": -5,
+        "lck": 5,
+        "def": 5,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "death-knight",
+      "name": "Death Knight",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": -5,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "archbishop",
+      "name": "Archbishop",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "death-knight",
+      "name": "Death Knight",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": -5,
+        "lck": 0,
+        "def": 0,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "flame-emperor",
+      "name": "Flame Emperor",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "agastya",
+      "name": "Agastya",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "saint",
+      "name": "Saint",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "verrat",
+      "name": "Verrat",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 5,
+        "cha": 5
+      }
+    }
+  ],
+  "enemy": [
+    {
+      "id": "noble",
+      "name": "Noble",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 0,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "commoner",
+      "name": "Commoner",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 0,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 0,
+        "cha": 0
+      }
+    },
+    {
+      "id": "dancer",
+      "name": "Dancer",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": -5,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": -5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "enlightened-one",
+      "name": "Enlightened One",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 10,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "armored-lord",
+      "name": "Armored Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "high-lord",
+      "name": "High Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 5,
+        "mag": 0,
+        "dex": 5,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "wyvern-master",
+      "name": "Wyvern Master",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "emperor",
+      "name": "Emperor",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "great-lord",
+      "name": "Great Lord",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 10,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "barbarossa",
+      "name": "Barbarossa",
+      "tier": "Unique",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 20,
+        "lck": 0,
+        "def": 5,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "myrmidon",
+      "name": "Myrmidon",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 0,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "soldier",
+      "name": "Soldier",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "fighter",
+      "name": "Fighter",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 10,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "monk",
+      "name": "Monk",
+      "tier": "Beginner",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 0,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 20,
+        "cha": 5
+      }
+    },
+    {
+      "id": "lord",
+      "name": "Lord",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 15,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 0,
+        "def": 10,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "lord-judith",
+      "name": "Lord (Judith)",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 0,
+        "dex": 10,
+        "spd": 10,
+        "lck": 0,
+        "def": 20,
+        "res": 0,
+        "cha": 10
+      }
+    },
+    {
+      "id": "mercenary",
+      "name": "Mercenary",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 10,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "thief",
+      "name": "Thief",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 15,
+        "mag": 0,
+        "dex": 10,
+        "spd": 15,
+        "lck": 0,
+        "def": 10,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "armored-knight",
+      "name": "Armored Knight",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": -30,
+        "lck": 0,
+        "def": 40,
+        "res": -20,
+        "cha": 5
+      }
+    },
+    {
+      "id": "cavalier",
+      "name": "Cavalier",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 20,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 15,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "brigand",
+      "name": "Brigand",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 25,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 10,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "archer",
+      "name": "Archer",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": 15,
+        "mag": 0,
+        "dex": 10,
+        "spd": 0,
+        "lck": 10,
+        "def": 0,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "brawler",
+      "name": "Brawler",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": -10,
+        "dex": 10,
+        "spd": 20,
+        "lck": 0,
+        "def": 10,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "mage",
+      "name": "Mage",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": -5,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -10,
+        "res": 35,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-mage",
+      "name": "Dark Mage",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": -5,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -10,
+        "res": 35,
+        "cha": 0
+      }
+    },
+    {
+      "id": "priest",
+      "name": "Priest",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 10,
+        "str": -5,
+        "mag": 5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 10,
+        "def": -10,
+        "res": 35,
+        "cha": 10
+      }
+    },
+    {
+      "id": "pegasus-knight",
+      "name": "Pegasus Knight",
+      "tier": "Intermediate",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 25,
+        "res": 25,
+        "cha": 10
+      }
+    },
+    {
+      "id": "hero",
+      "name": "Hero",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 22,
+        "mag": 0,
+        "dex": 5,
+        "spd": 15,
+        "lck": 0,
+        "def": 30,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "swordmaster",
+      "name": "Swordmaster",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 20,
+        "mag": 0,
+        "dex": 10,
+        "spd": 30,
+        "lck": 0,
+        "def": 25,
+        "res": -5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "assassin",
+      "name": "Assassin",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 18,
+        "mag": 0,
+        "dex": 20,
+        "spd": 30,
+        "lck": 0,
+        "def": 25,
+        "res": 0,
+        "cha": 0
+      }
+    },
+    {
+      "id": "fortress-knight",
+      "name": "Fortress Knight",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 20,
+        "mag": 0,
+        "dex": 0,
+        "spd": -30,
+        "lck": 0,
+        "def": 60,
+        "res": -20,
+        "cha": 5
+      }
+    },
+    {
+      "id": "fortress-knight-chapter-5-gilbert",
+      "name": "Fortress Knight (Chapter 5 Gilbert)",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 20,
+        "mag": 0,
+        "dex": 0,
+        "spd": -30,
+        "lck": 0,
+        "def": 50,
+        "res": -20,
+        "cha": 0
+      }
+    },
+    {
+      "id": "paladin",
+      "name": "Paladin",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 15,
+        "mag": 0,
+        "dex": 5,
+        "spd": 0,
+        "lck": 5,
+        "def": 40,
+        "res": 10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "paladin-prologue-jeralt",
+      "name": "Paladin (Prologue Jeralt)",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 5,
+        "mag": 0,
+        "dex": 5,
+        "spd": 5,
+        "lck": 5,
+        "def": 10,
+        "res": 10,
+        "cha": 0
+      }
+    },
+    {
+      "id": "pegasus-knight-enemy-only",
+      "name": "Pegasus Knight (enemy only)",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 25,
+        "res": 25,
+        "cha": 10
+      }
+    },
+    {
+      "id": "wyvern-rider",
+      "name": "Wyvern Rider",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 25,
+        "mag": -5,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 35,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "warrior",
+      "name": "Warrior",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 30,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 25,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "sniper",
+      "name": "Sniper",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 30,
+        "spd": 0,
+        "lck": 0,
+        "def": 20,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "grappler",
+      "name": "Grappler",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 18,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 25,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "warlock",
+      "name": "Warlock",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 50,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-bishop",
+      "name": "Dark Bishop",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": -5,
+        "res": 50,
+        "cha": 0
+      }
+    },
+    {
+      "id": "bishop",
+      "name": "Bishop",
+      "tier": "Advanced",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 10,
+        "def": -5,
+        "res": 50,
+        "cha": 10
+      }
+    },
+    {
+      "id": "falcon-knight",
+      "name": "Falcon Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 23,
+        "mag": 0,
+        "dex": 0,
+        "spd": 20,
+        "lck": 0,
+        "def": 35,
+        "res": 35,
+        "cha": 10
+      }
+    },
+    {
+      "id": "wyvern-lord",
+      "name": "Wyvern Lord",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 28,
+        "mag": -5,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 50,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "mortal-savant",
+      "name": "Mortal Savant",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 20,
+        "mag": 10,
+        "dex": 0,
+        "spd": -10,
+        "lck": 20,
+        "def": 20,
+        "res": 35,
+        "cha": 5
+      }
+    },
+    {
+      "id": "great-knight",
+      "name": "Great Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 22,
+        "mag": 0,
+        "dex": 0,
+        "spd": -20,
+        "lck": 0,
+        "def": 55,
+        "res": -10,
+        "cha": 5
+      }
+    },
+    {
+      "id": "bow-knight",
+      "name": "Bow Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 15,
+        "mag": 0,
+        "dex": 10,
+        "spd": -5,
+        "lck": 0,
+        "def": 25,
+        "res": 5,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-knight",
+      "name": "Dark Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 15,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 20,
+        "res": 45,
+        "cha": 5
+      }
+    },
+    {
+      "id": "holy-knight",
+      "name": "Holy Knight",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 35,
+        "str": 0,
+        "mag": 20,
+        "dex": 0,
+        "spd": 0,
+        "lck": 10,
+        "def": 5,
+        "res": 50,
+        "cha": 10
+      }
+    },
+    {
+      "id": "war-master",
+      "name": "War Master",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 60,
+        "str": 32,
+        "mag": 0,
+        "dex": 0,
+        "spd": 20,
+        "lck": 0,
+        "def": 35,
+        "res": 0,
+        "cha": 5
+      }
+    },
+    {
+      "id": "gremory",
+      "name": "Gremory",
+      "tier": "Master",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 0,
+        "mag": 35,
+        "dex": 20,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 55,
+        "cha": 10
+      }
+    },
+    {
+      "id": "trickster",
+      "name": "Trickster",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 18,
+        "mag": 0,
+        "dex": 15,
+        "spd": 28,
+        "lck": 10,
+        "def": 25,
+        "res": 10,
+        "cha": 0
+      }
+    },
+    {
+      "id": "war-monk-cleric",
+      "name": "War Monk/Cleric",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 18,
+        "mag": 0,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 25,
+        "res": 15,
+        "cha": 5
+      }
+    },
+    {
+      "id": "dark-flier",
+      "name": "Dark Flier",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 15,
+        "mag": 0,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 25,
+        "res": 25,
+        "cha": 10
+      }
+    },
+    {
+      "id": "valkyrie",
+      "name": "Valkyrie",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 0,
+        "mag": 15,
+        "dex": 0,
+        "spd": 0,
+        "lck": 10,
+        "def": 5,
+        "res": 55,
+        "cha": 15
+      }
+    },
+    {
+      "id": "death-knight",
+      "name": "Death Knight",
+      "tier": "DLC Exclusive",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 25,
+        "mag": 10,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 15,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "archbishop",
+      "name": "Archbishop",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "death-knight",
+      "name": "Death Knight",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 20,
+        "str": 25,
+        "mag": 10,
+        "dex": 0,
+        "spd": 10,
+        "lck": 0,
+        "def": 15,
+        "res": 5,
+        "cha": 0
+      }
+    },
+    {
+      "id": "flame-emperor",
+      "name": "Flame Emperor",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 5,
+        "res": 5,
+        "cha": 10
+      }
+    },
+    {
+      "id": "agastya",
+      "name": "Agastya",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 30,
+        "str": 10,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 0,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "king-of-liberation",
+      "name": "King of Liberation",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 60,
+        "str": 10,
+        "mag": 0,
+        "dex": 10,
+        "spd": 10,
+        "lck": 0,
+        "def": 30,
+        "res": 30,
+        "cha": 10
+      }
+    },
+    {
+      "id": "saint",
+      "name": "Saint",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 40,
+        "str": 20,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 20,
+        "res": 10,
+        "cha": 10
+      }
+    },
+    {
+      "id": "verrat",
+      "name": "Verrat",
+      "tier": "Enemy/NPC",
+      "growth_modifiers": {
+        "hp": 50,
+        "str": 0,
+        "mag": 10,
+        "dex": 0,
+        "spd": 0,
+        "lck": 0,
+        "def": 50,
+        "res": 50,
+        "cha": 5
+      }
+    }
+  ]
+}

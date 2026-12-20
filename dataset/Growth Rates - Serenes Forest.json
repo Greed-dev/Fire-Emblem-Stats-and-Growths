@@ -1,0 +1,747 @@
+{
+  "game": "three-houses",
+  "stat_keys": [
+    "hp",
+    "str",
+    "mag",
+    "dex",
+    "spd",
+    "lck",
+    "def",
+    "res",
+    "cha"
+  ],
+  "characters": [
+    {
+      "id": "protagonist",
+      "name": "Protagonist",
+      "faction": "You and the Enigmatic Girl",
+      "is_npc": false,
+      "growths": {
+        "hp": 45,
+        "str": 45,
+        "mag": 35,
+        "dex": 45,
+        "spd": 45,
+        "lck": 45,
+        "def": 35,
+        "res": 30,
+        "cha": 45
+      }
+    },
+    {
+      "id": "sothis",
+      "name": "Sothis",
+      "faction": "You and the Enigmatic Girl",
+      "is_npc": true,
+      "growths": {
+        "hp": 35,
+        "str": 30,
+        "mag": 65,
+        "dex": 40,
+        "spd": 40,
+        "lck": 65,
+        "def": 30,
+        "res": 60,
+        "cha": 70
+      }
+    },
+    {
+      "id": "edelgard",
+      "name": "Edelgard",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 40,
+        "str": 55,
+        "mag": 45,
+        "dex": 45,
+        "spd": 40,
+        "lck": 30,
+        "def": 35,
+        "res": 35,
+        "cha": 60
+      }
+    },
+    {
+      "id": "hubert",
+      "name": "Hubert",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 30,
+        "mag": 55,
+        "dex": 45,
+        "spd": 45,
+        "lck": 35,
+        "def": 25,
+        "res": 40,
+        "cha": 35
+      }
+    },
+    {
+      "id": "dorothea",
+      "name": "Dorothea",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 40,
+        "str": 20,
+        "mag": 40,
+        "dex": 45,
+        "spd": 40,
+        "lck": 35,
+        "def": 15,
+        "res": 35,
+        "cha": 40
+      }
+    },
+    {
+      "id": "ferdinand",
+      "name": "Ferdinand",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 45,
+        "mag": 20,
+        "dex": 40,
+        "spd": 50,
+        "lck": 40,
+        "def": 35,
+        "res": 20,
+        "cha": 40
+      }
+    },
+    {
+      "id": "bernadetta",
+      "name": "Bernadetta",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 35,
+        "mag": 20,
+        "dex": 55,
+        "spd": 50,
+        "lck": 25,
+        "def": 20,
+        "res": 30,
+        "cha": 35
+      }
+    },
+    {
+      "id": "caspar",
+      "name": "Caspar",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 55,
+        "str": 45,
+        "mag": 25,
+        "dex": 45,
+        "spd": 45,
+        "lck": 40,
+        "def": 30,
+        "res": 20,
+        "cha": 25
+      }
+    },
+    {
+      "id": "petra",
+      "name": "Petra",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 45,
+        "str": 40,
+        "mag": 25,
+        "dex": 50,
+        "spd": 60,
+        "lck": 45,
+        "def": 30,
+        "res": 15,
+        "cha": 35
+      }
+    },
+    {
+      "id": "linhardt",
+      "name": "Linhardt",
+      "faction": "Black Eagles",
+      "is_npc": false,
+      "growths": {
+        "hp": 30,
+        "str": 30,
+        "mag": 45,
+        "dex": 40,
+        "spd": 40,
+        "lck": 45,
+        "def": 30,
+        "res": 45,
+        "cha": 20
+      }
+    },
+    {
+      "id": "dimitri",
+      "name": "Dimitri",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 55,
+        "str": 60,
+        "mag": 20,
+        "dex": 50,
+        "spd": 50,
+        "lck": 25,
+        "def": 40,
+        "res": 20,
+        "cha": 55
+      }
+    },
+    {
+      "id": "dedue",
+      "name": "Dedue",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 60,
+        "str": 50,
+        "mag": 15,
+        "dex": 30,
+        "spd": 20,
+        "lck": 25,
+        "def": 50,
+        "res": 10,
+        "cha": 30
+      }
+    },
+    {
+      "id": "felix",
+      "name": "Felix",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 45,
+        "str": 55,
+        "mag": 30,
+        "dex": 45,
+        "spd": 55,
+        "lck": 40,
+        "def": 30,
+        "res": 20,
+        "cha": 30
+      }
+    },
+    {
+      "id": "mercedes",
+      "name": "Mercedes",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 30,
+        "str": 25,
+        "mag": 50,
+        "dex": 45,
+        "spd": 40,
+        "lck": 30,
+        "def": 25,
+        "res": 45,
+        "cha": 40
+      }
+    },
+    {
+      "id": "ashe",
+      "name": "Ashe",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 35,
+        "mag": 25,
+        "dex": 55,
+        "spd": 50,
+        "lck": 40,
+        "def": 20,
+        "res": 35,
+        "cha": 25
+      }
+    },
+    {
+      "id": "annette",
+      "name": "Annette",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 25,
+        "str": 30,
+        "mag": 50,
+        "dex": 50,
+        "spd": 35,
+        "lck": 35,
+        "def": 20,
+        "res": 30,
+        "cha": 35
+      }
+    },
+    {
+      "id": "sylvain",
+      "name": "Sylvain",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 55,
+        "str": 45,
+        "mag": 30,
+        "dex": 35,
+        "spd": 50,
+        "lck": 35,
+        "def": 40,
+        "res": 25,
+        "cha": 40
+      }
+    },
+    {
+      "id": "ingrid",
+      "name": "Ingrid",
+      "faction": "Blue Lions",
+      "is_npc": false,
+      "growths": {
+        "hp": 40,
+        "str": 35,
+        "mag": 35,
+        "dex": 40,
+        "spd": 60,
+        "lck": 45,
+        "def": 30,
+        "res": 40,
+        "cha": 45
+      }
+    },
+    {
+      "id": "claude",
+      "name": "Claude",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 40,
+        "mag": 25,
+        "dex": 60,
+        "spd": 55,
+        "lck": 45,
+        "def": 30,
+        "res": 25,
+        "cha": 55
+      }
+    },
+    {
+      "id": "lorenz",
+      "name": "Lorenz",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 55,
+        "str": 40,
+        "mag": 40,
+        "dex": 45,
+        "spd": 40,
+        "lck": 25,
+        "def": 30,
+        "res": 40,
+        "cha": 35
+      }
+    },
+    {
+      "id": "hilda",
+      "name": "Hilda",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 45,
+        "mag": 25,
+        "dex": 30,
+        "spd": 50,
+        "lck": 35,
+        "def": 35,
+        "res": 20,
+        "cha": 50
+      }
+    },
+    {
+      "id": "raphael",
+      "name": "Raphael",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 65,
+        "str": 50,
+        "mag": 15,
+        "dex": 35,
+        "spd": 15,
+        "lck": 35,
+        "def": 45,
+        "res": 10,
+        "cha": 25
+      }
+    },
+    {
+      "id": "lysithea",
+      "name": "Lysithea",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 20,
+        "str": 15,
+        "mag": 60,
+        "dex": 60,
+        "spd": 50,
+        "lck": 15,
+        "def": 10,
+        "res": 25,
+        "cha": 25
+      }
+    },
+    {
+      "id": "ignatz",
+      "name": "Ignatz",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 35,
+        "mag": 30,
+        "dex": 50,
+        "spd": 50,
+        "lck": 55,
+        "def": 25,
+        "res": 35,
+        "cha": 25
+      }
+    },
+    {
+      "id": "marianne",
+      "name": "Marianne",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 20,
+        "mag": 50,
+        "dex": 40,
+        "spd": 40,
+        "lck": 35,
+        "def": 15,
+        "res": 45,
+        "cha": 40
+      }
+    },
+    {
+      "id": "leonie",
+      "name": "Leonie",
+      "faction": "Golden Deer",
+      "is_npc": false,
+      "growths": {
+        "hp": 40,
+        "str": 40,
+        "mag": 20,
+        "dex": 55,
+        "spd": 60,
+        "lck": 40,
+        "def": 40,
+        "res": 15,
+        "cha": 40
+      }
+    },
+    {
+      "id": "rhea",
+      "name": "Rhea",
+      "faction": "Church of Seiros",
+      "is_npc": true,
+      "growths": {
+        "hp": 45,
+        "str": 35,
+        "mag": 45,
+        "dex": 40,
+        "spd": 40,
+        "lck": 40,
+        "def": 30,
+        "res": 40,
+        "cha": 70
+      }
+    },
+    {
+      "id": "manuela",
+      "name": "Manuela",
+      "faction": "Church of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 35,
+        "mag": 35,
+        "dex": 40,
+        "spd": 60,
+        "lck": 35,
+        "def": 30,
+        "res": 25,
+        "cha": 50
+      }
+    },
+    {
+      "id": "hanneman",
+      "name": "Hanneman",
+      "faction": "Church of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 40,
+        "str": 30,
+        "mag": 55,
+        "dex": 45,
+        "spd": 20,
+        "lck": 35,
+        "def": 25,
+        "res": 40,
+        "cha": 35
+      }
+    },
+    {
+      "id": "seteth",
+      "name": "Seteth",
+      "faction": "Church of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 45,
+        "mag": 35,
+        "dex": 50,
+        "spd": 50,
+        "lck": 25,
+        "def": 30,
+        "res": 25,
+        "cha": 45
+      }
+    },
+    {
+      "id": "flayn",
+      "name": "Flayn",
+      "faction": "Church of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 25,
+        "str": 25,
+        "mag": 55,
+        "dex": 45,
+        "spd": 35,
+        "lck": 15,
+        "def": 25,
+        "res": 50,
+        "cha": 45
+      }
+    },
+    {
+      "id": "cyril",
+      "name": "Cyril",
+      "faction": "Church of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 20,
+        "mag": 15,
+        "dex": 40,
+        "spd": 40,
+        "lck": 30,
+        "def": 10,
+        "res": 10,
+        "cha": 15
+      }
+    },
+    {
+      "id": "jeralt",
+      "name": "Jeralt",
+      "faction": "Knights of Seiros",
+      "is_npc": true,
+      "growths": {
+        "hp": 50,
+        "str": 45,
+        "mag": 20,
+        "dex": 45,
+        "spd": 40,
+        "lck": 25,
+        "def": 35,
+        "res": 35,
+        "cha": 35
+      }
+    },
+    {
+      "id": "catherine",
+      "name": "Catherine",
+      "faction": "Knights of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 50,
+        "mag": 25,
+        "dex": 40,
+        "spd": 55,
+        "lck": 30,
+        "def": 30,
+        "res": 20,
+        "cha": 25
+      }
+    },
+    {
+      "id": "alois",
+      "name": "Alois",
+      "faction": "Knights of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 45,
+        "str": 45,
+        "mag": 20,
+        "dex": 35,
+        "spd": 40,
+        "lck": 30,
+        "def": 40,
+        "res": 20,
+        "cha": 40
+      }
+    },
+    {
+      "id": "gilbert",
+      "name": "Gilbert",
+      "faction": "Knights of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 55,
+        "str": 45,
+        "mag": 20,
+        "dex": 45,
+        "spd": 30,
+        "lck": 15,
+        "def": 45,
+        "res": 10,
+        "cha": 35
+      }
+    },
+    {
+      "id": "shamir",
+      "name": "Shamir",
+      "faction": "Knights of Seiros",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 40,
+        "mag": 20,
+        "dex": 55,
+        "spd": 40,
+        "lck": 55,
+        "def": 20,
+        "res": 15,
+        "cha": 30
+      }
+    },
+    {
+      "id": "yuri",
+      "name": "Yuri",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 30,
+        "str": 40,
+        "mag": 35,
+        "dex": 40,
+        "spd": 65,
+        "lck": 45,
+        "def": 30,
+        "res": 35,
+        "cha": 50
+      }
+    },
+    {
+      "id": "balthus",
+      "name": "Balthus",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 50,
+        "mag": 30,
+        "dex": 25,
+        "spd": 30,
+        "lck": 20,
+        "def": 45,
+        "res": 30,
+        "cha": 30
+      }
+    },
+    {
+      "id": "constance",
+      "name": "Constance",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 20,
+        "str": 20,
+        "mag": 60,
+        "dex": 30,
+        "spd": 35,
+        "lck": 15,
+        "def": 15,
+        "res": 30,
+        "cha": 25
+      }
+    },
+    {
+      "id": "hapi",
+      "name": "Hapi",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 35,
+        "mag": 45,
+        "dex": 45,
+        "spd": 40,
+        "lck": 20,
+        "def": 15,
+        "res": 45,
+        "cha": 25
+      }
+    },
+    {
+      "id": "jeritza",
+      "name": "Jeritza",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 50,
+        "str": 50,
+        "mag": 35,
+        "dex": 35,
+        "spd": 60,
+        "lck": 30,
+        "def": 40,
+        "res": 25,
+        "cha": 25
+      }
+    },
+    {
+      "id": "anna",
+      "name": "Anna",
+      "faction": "DLC Exclusive",
+      "is_npc": false,
+      "growths": {
+        "hp": 35,
+        "str": 35,
+        "mag": 35,
+        "dex": 45,
+        "spd": 55,
+        "lck": 45,
+        "def": 30,
+        "res": 40,
+        "cha": 50
+      }
+    }
+  ]
+}
