@@ -1,0 +1,692 @@
+{
+  "game": "three-houses",
+  "formula_notes": {
+    "level_by_chapter": "1 + 2 * (chapter - 1) for Ch. 1-12",
+    "rounding": "half-up (0.5 -> +1)",
+    "growth_floor": 5,
+    "def_res_cap": 60
+  },
+  "characters": {
+    "protagonist": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Commoner",
+        "tier": "Unique"
+      },
+      "note": "Always joins in Ch. 1 at Lv. 1."
+    },
+    "edelgard": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Noble",
+        "tier": "Unique"
+      },
+      "note": "Black Eagles leader; in-house only."
+    },
+    "hubert": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Noble",
+        "tier": "Unique"
+      },
+      "note": "Black Eagles retainer; in-house only."
+    },
+    "dimitri": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Noble",
+        "tier": "Unique"
+      },
+      "note": "Blue Lions leader; in-house only."
+    },
+    "dedue": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Commoner",
+        "tier": "Unique"
+      },
+      "note": "Blue Lions retainer; in-house only."
+    },
+    "claude": {
+      "mode": "fixed",
+      "chapter": 1,
+      "level": 1,
+      "class": {
+        "name": "Noble",
+        "tier": "Unique"
+      },
+      "note": "Golden Deer leader; in-house only."
+    },
+    "ferdinand": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Soldier",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Cavalier",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Dex + Heavy Armor)."
+    },
+    "linhardt": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Priest",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Mag + Reason)."
+    },
+    "caspar": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Brigand",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Str + Brawling)."
+    },
+    "bernadetta": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Archer",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Str + Bow)."
+    },
+    "dorothea": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mage",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Cha + Authority)."
+    },
+    "petra": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Myrmidon",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Thief",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Dex + Riding)."
+    },
+    "felix": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Myrmidon",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mercenary",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Spd + Sword)."
+    },
+    "ashe": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Archer",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Cha + Lance)."
+    },
+    "sylvain": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Soldier",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Cavalier",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (free for F!Byleth)."
+    },
+    "mercedes": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Priest",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Mag + Bow)."
+    },
+    "annette": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mage",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Mag + Faith)."
+    },
+    "ingrid": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Soldier",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Pegasus Knight",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 6-12 gets Enemy Pegasus Knight growths."
+    },
+    "lorenz": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Soldier",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Cavalier",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Cha + Reason)."
+    },
+    "raphael": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Brawler",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Str + Heavy Armor)."
+    },
+    "ignatz": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Archer",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Dex + Authority)."
+    },
+    "lysithea": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mage",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Mag + Faith)."
+    },
+    "marianne": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Priest",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Mag + Riding)."
+    },
+    "hilda": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Brigand",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "BL: Ch. 2-12. BE: Ch. 12 on Silver Snow only."
+    },
+    "leonie": {
+      "mode": "chapter_tiers",
+      "min_chapter": 1,
+      "max_chapter": 12,
+      "in_house_chapter": 1,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Soldier",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Cavalier",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "In-house Ch. 1; OOH Ch. 2-12 (Str + Lance)."
+    },
+    "yuri": {
+      "mode": "chapter_tiers",
+      "min_chapter": 2,
+      "max_chapter": 12,
+      "in_house_chapter": null,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Myrmidon",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Thief",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "DLC: Ch. 2-12 after CS Ch. 6."
+    },
+    "balthus": {
+      "mode": "chapter_tiers",
+      "min_chapter": 2,
+      "max_chapter": 12,
+      "in_house_chapter": null,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Fighter",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Brawler",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "DLC: Ch. 2-12 after CS Ch. 4."
+    },
+    "constance": {
+      "mode": "chapter_tiers",
+      "min_chapter": 2,
+      "max_chapter": 12,
+      "in_house_chapter": null,
+      "classes": {
+        "1-2": {
+          "name": "Noble",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mage",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "DLC: Ch. 2-12 after CS Ch. 2."
+    },
+    "hapi": {
+      "mode": "chapter_tiers",
+      "min_chapter": 2,
+      "max_chapter": 12,
+      "in_house_chapter": null,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Monk",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Mage",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "DLC: Ch. 2-12 after CS Ch. 5."
+    },
+    "anna": {
+      "mode": "chapter_tiers",
+      "min_chapter": 3,
+      "max_chapter": 12,
+      "in_house_chapter": null,
+      "classes": {
+        "1-2": {
+          "name": "Commoner",
+          "tier": "Unique"
+        },
+        "3-5": {
+          "name": "Myrmidon",
+          "tier": "Beginner"
+        },
+        "6-12": {
+          "name": "Thief",
+          "tier": "Intermediate"
+        }
+      },
+      "note": "DLC: free recruit starting Ch. 3."
+    },
+    "flayn": {
+      "mode": "fixed",
+      "chapter": 7,
+      "level": 11,
+      "class": {
+        "name": "Priest",
+        "tier": "Intermediate"
+      },
+      "note": "Auto-joins Ch. 7 (Lv. 11 Priest) with unique fixed stats.",
+      "fixed_stats": {
+        "hp": 28,
+        "str": 8,
+        "mag": 15,
+        "dex": 11,
+        "spd": 9,
+        "lck": 8,
+        "def": 7,
+        "res": 16,
+        "cha": 15
+      }
+    },
+    "cyril": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 5,
+      "max_chapter": 12,
+      "class": {
+        "name": "Commoner",
+        "tier": "Unique"
+      },
+      "aptitude": true,
+      "note": "BL/GD: Ch. 5-12. SS: auto-joins Ch. 12. CF: unrecruitable. Aptitude +20% all growths."
+    },
+    "catherine": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 4,
+      "max_chapter": 12,
+      "class": {
+        "name": "Swordmaster",
+        "tier": "Advanced"
+      },
+      "aptitude": false,
+      "note": "BL/GD: Ch. 4-12. SS: auto-joins Ch. 12. CF: unrecruitable."
+    },
+    "shamir": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 6,
+      "max_chapter": 12,
+      "class": {
+        "name": "Sniper",
+        "tier": "Advanced"
+      },
+      "aptitude": false,
+      "note": "All routes: Ch. 6-12 (starts in Advanced Sniper)."
+    },
+    "hanneman": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 8,
+      "max_chapter": 12,
+      "class": {
+        "name": "Mage",
+        "tier": "Intermediate"
+      },
+      "aptitude": false,
+      "note": "All routes: Ch. 8-12 (Res autolevel growth capped at 60%)."
+    },
+    "manuela": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 8,
+      "max_chapter": 12,
+      "class": {
+        "name": "Priest",
+        "tier": "Intermediate"
+      },
+      "aptitude": false,
+      "note": "All routes: Ch. 8-12."
+    },
+    "alois": {
+      "mode": "chapter_fixed_class",
+      "min_chapter": 11,
+      "max_chapter": 12,
+      "class": {
+        "name": "Warrior",
+        "tier": "Advanced"
+      },
+      "aptitude": false,
+      "note": "All routes: Ch. 11-12 (CF: Ch. 11 explore only)."
+    },
+    "seteth": {
+      "mode": "fixed",
+      "chapter": 12,
+      "level": 23,
+      "class": {
+        "name": "Wyvern Rider",
+        "tier": "Advanced"
+      },
+      "note": "Auto-joins Ch. 12 (Lv. 23 Wyvern Rider) on BL/GD/SS."
+    },
+    "gilbert": {
+      "mode": "fixed",
+      "chapter": 13,
+      "level": 26,
+      "class": {
+        "name": "Fortress Knight",
+        "tier": "Advanced"
+      },
+      "note": "Azure Moon (BL) only: auto-joins Ch. 13 (Lv. 26 Fortress Knight)."
+    },
+    "jeritza": {
+      "mode": "fixed",
+      "chapter": 13,
+      "level": 27,
+      "class": {
+        "name": "Death Knight",
+        "tier": "DLC Exclusive"
+      },
+      "note": "Crimson Flower (BE) only: auto-joins Ch. 13 (Lv. 27 Death Knight)."
+    }
+  }
+}
